@@ -1,16 +1,18 @@
-## Hi there 👋
+# Ahsan Qamar
 
-<!--
-**Ahsan-Qamar-Dev/Ahsan-Qamar-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS undergrad at UMT Lahore | Flutter Intern | Into AI/ML and mobile dev
 
-Here are some ideas to get you started:
+## About
+- 🎓 BS Computer Science, graduating 2027
+- 💼 Flutter Intern at Big Brains
+- 📍 Lahore, Pakistan
+- 📧 ahsan.qamar2004@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Python, C++, JavaScript, Dart, Flutter, TensorFlow, Keras, MySQL, FastAPI, AWS, WordPress, React, 
+
+## Projects
+- **ToonScript** – AI pipeline that generates manga panels using LLMs + Stable Diffusion
+- **Traffic Sign CNN** – Custom CNN on GTSRB dataset with CLAHE preprocessing
+- **Gadgets Store** – Full stack web app with Python backend and MySQL
+- **AWS Hosting** – Deployed a web app on Amazon S3
