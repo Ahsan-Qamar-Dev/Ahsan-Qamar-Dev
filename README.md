@@ -9,7 +9,7 @@ CS undergrad at UMT Lahore | Flutter Intern | Into AI/ML and mobile dev
 - 📧 ahsan.qamar2004@gmail.com
 
 ## Skills
-Python, C++, JavaScript, Dart, Flutter, TensorFlow, Keras, MySQL, FastAPI, AWS, WordPress, React, 
+Python, JavaScript, Dart, Flutter, TensorFlow, Keras, MySQL, FastAPI, AWS, WordPress, React, C++
 
 ## Projects
 - **ToonScript** – AI pipeline that generates manga panels using LLMs + Stable Diffusion
